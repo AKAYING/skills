@@ -14,6 +14,14 @@
 
 如果未识别，重启 Codex 后用 $y2k-toy-poster 生成。也可手动下载仓库 ZIP，解压后将 [SKILL.md](SKILL.md) 放进当前项目的 .agents/skills/y2k-toy-poster/ 目录，再从该项目开启新对话。
 
+## 顶部英文大字
+
+默认根据照片选一个英文单词，用大写粗斜体横跨背景顶部。想自己定标题，可以说「使用 y2k-toy-poster 生成，标题用 DREAM」。想保留纯色背景，可以加「不要文字」。
+
+## 已安装怎么更新
+
+在 Codex 中发送「请从 https://github.com/AKAYING/y2k-toy-poster 的 main 分支更新已安装的 y2k-toy-poster，先备份本地修改，再替换 SKILL.md 和 README.md」。更新后新开对话。手动安装的用户可直接用最新版 SKILL.md 替换原文件。如果项目和个人目录都有副本，请同步更新。
+
 ## 选照片和使用条件
 
 - 需要支持加载 Skill、读取图片、用原图作参考编辑并返回图片的 AI 环境，以及可用的生图权限和额度。Skill 本身只包含指令，不提供模型或额度。
