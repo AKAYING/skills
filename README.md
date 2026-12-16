@@ -6,7 +6,7 @@
 
 复制下面整句发给 Codex，需要能联网访问 GitHub 并写入本地技能目录。
 
-> 请用 $skill-installer 从 https://github.com/AKAYING/y2k-toy-poster 安装根目录的 Skill，参数为 --repo AKAYING/y2k-toy-poster --path . --name toy-poster
+> 请用 $skill-installer 从 https://github.com/AKAYING/skills 安装根目录的 Skill，参数为 --repo AKAYING/skills --path . --name toy-poster
 
 装好后新开对话，上传一张清晰单人照，发送以下口令。
 
@@ -20,7 +20,7 @@
 
 ## 已安装怎么更新
 
-在 Codex 中发送「请从 https://github.com/AKAYING/y2k-toy-poster 的 main 分支更新已安装的 toy-poster，先备份本地修改，再替换 SKILL.md 和 README.md」。更新后新开对话。手动安装的用户可直接用最新版 SKILL.md 替换原文件。如果项目和个人目录都有副本，请同步更新。
+在 Codex 中发送「请从 https://github.com/AKAYING/skills 的 main 分支更新已安装的 toy-poster，先备份本地修改，再替换 SKILL.md 和 README.md」。更新后新开对话。手动安装的用户可直接用最新版 SKILL.md 替换原文件。如果项目和个人目录都有副本，请同步更新。
 
 ## 选照片和使用条件
 
