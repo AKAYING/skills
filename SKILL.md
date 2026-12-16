@@ -1,6 +1,6 @@
 ---
-name: toy-poster
-description: 上传单张真人照片后，按「使用 toy-poster 生成」或真人头像配乐高积木身体的 Y2K 海报请求，保留本人相貌与手势互动，生成一张顶部带英文大标题的全身人偶海报。
+name: toy-poster-skill
+description: 上传单张真人照片后，按「使用 toy-poster-skill 生成」或真人头像配乐高积木身体的 Y2K 海报请求，保留本人相貌与手势互动，生成一张顶部带英文大标题的全身人偶海报。
 ---
 
 # 真人头部 × 积木人仔
